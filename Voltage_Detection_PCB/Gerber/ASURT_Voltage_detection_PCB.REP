@@ -2,10 +2,8 @@
 FileName = ASURT_Voltage_detection_PCB.GBR
 AutoAperture = True
 *************************************************************
-Generating : Bottom Solder
-      File : ASURT_Voltage_detection_PCB.GBS
-
-    Adding Layer      : Bottom Solder
+Generating : Bottom Layer
+      File : ASURT_Voltage_detection_PCB.GBL
 
     Adding Layer      : Bottom Layer
 
@@ -13,41 +11,10 @@ Generating : Bottom Solder
 
 
 Used DCodes :
-    D23
-    D28
-    D29
-    D30
-    D31
+    D17
     D32
-    D33
-    D34
-    D35
-    D36
     D37
     D38
-*************************************************************
-
-*************************************************************
-Generating : Top Layer
-      File : ASURT_Voltage_detection_PCB.GTL
-
-    Adding Layer      : Top Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D15
-    D18
-    D19
-    D20
-    D21
-    D22
-    D31
-    D36
-    D37
-    D39
-    D40
     D41
     D42
     D43
@@ -55,49 +22,7 @@ Used DCodes :
     D45
     D46
     D47
-*************************************************************
-
-*************************************************************
-Generating : Bottom Paste
-      File : ASURT_Voltage_detection_PCB.GBP
-
-    Adding Layer      : Bottom Paste
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Paste
-      File : ASURT_Voltage_detection_PCB.GTP
-
-    Adding Layer      : Top Paste
-
-    Adding Layer      : Top Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D18
-    D19
-    D20
-    D21
-    D22
-*************************************************************
-
-*************************************************************
-Generating : Bottom Overlay
-      File : ASURT_Voltage_detection_PCB.GBO
-
-    Adding Layer      : Bottom Overlay
-
-
-Used DCodes :
+    D48
 *************************************************************
 
 *************************************************************
@@ -116,6 +41,63 @@ Used DCodes :
     D15
     D16
     D17
+    D18
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste
+      File : ASURT_Voltage_detection_PCB.GBP
+
+    Adding Layer      : Bottom Paste
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Layer
+      File : ASURT_Voltage_detection_PCB.GTL
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D19
+    D20
+    D21
+    D22
+    D23
+    D32
+    D37
+    D38
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D47
+    D48
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : ASURT_Voltage_detection_PCB.GBO
+
+    Adding Layer      : Bottom Overlay
+
+
+Used DCodes :
+    D12
+    D14
 *************************************************************
 
 *************************************************************
@@ -130,8 +112,7 @@ Generating : Top Solder
 
 
 Used DCodes :
-    D20
-    D23
+    D21
     D24
     D25
     D26
@@ -147,11 +128,14 @@ Used DCodes :
     D36
     D37
     D38
+    D39
 *************************************************************
 
 *************************************************************
-Generating : Bottom Layer
-      File : ASURT_Voltage_detection_PCB.GBL
+Generating : Bottom Solder
+      File : ASURT_Voltage_detection_PCB.GBS
+
+    Adding Layer      : Bottom Solder
 
     Adding Layer      : Bottom Layer
 
@@ -159,17 +143,37 @@ Generating : Bottom Layer
 
 
 Used DCodes :
-    D15
+    D24
+    D29
+    D30
     D31
+    D32
+    D33
+    D34
+    D35
     D36
     D37
-    D41
-    D42
-    D43
-    D44
-    D45
-    D46
-    D47
+    D38
+    D39
+*************************************************************
+
+*************************************************************
+Generating : Top Paste
+      File : ASURT_Voltage_detection_PCB.GTP
+
+    Adding Layer      : Top Paste
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D19
+    D20
+    D21
+    D22
+    D23
 *************************************************************
 
 *************************************************************
@@ -178,6 +182,6 @@ Generating : Profile
 
 
 Used DCodes :
-    D48
+    D49
 *************************************************************
 
